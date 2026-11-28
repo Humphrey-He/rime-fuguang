@@ -1,0 +1,208 @@
+{
+  "id": "emilia_frost",
+  "name": "爱蜜莉雅／Emilia Frost",
+  "author": "Custom",
+  "weasel": {
+    "horizontal": true,
+    "inline_preedit": false,
+    "font_face": "Microsoft YaHei UI, Microsoft YaHei, Segoe UI, Segoe UI Emoji",
+    "label_font_face": "Segoe UI, Microsoft YaHei UI",
+    "comment_font_face": "Microsoft YaHei UI",
+    "font_point": 13,
+    "label_font_point": 12,
+    "comment_font_point": 11,
+    "label_format": "%s",
+    "mark_text": "",
+    "layout": {
+      "align_type": "center",
+      "min_width": 500,
+      "border_width": 1,
+      "margin_x": 16,
+      "margin_y": 12,
+      "spacing": 12,
+      "candidate_spacing": 22,
+      "hilite_spacing": 6,
+      "hilite_padding_x": 12,
+      "hilite_padding_y": 6,
+      "corner_radius": 20,
+      "round_corner": 14,
+      "shadow_radius": 10,
+      "shadow_offset_x": 0,
+      "shadow_offset_y": 4
+    },
+    "colors_rgba": {
+      "back_color": "#E7E0F4F5",
+      "border_color": "#CFC4EBFF",
+      "shadow_color": "#B8A6DBB8",
+      "text_color": "#4E3E6EFF",
+      "label_color": "#9484B8FF",
+      "candidate_text_color": "#4E3E6EFF",
+      "comment_text_color": "#9484B8FF",
+      "hilited_text_color": "#4E3E6EFF",
+      "hilited_back_color": "#00000000",
+      "hilited_label_color": "#FFFFFFFF",
+      "hilited_candidate_text_color": "#FFFFFFFF",
+      "hilited_candidate_back_color": "#BFAAF2FF",
+      "hilited_candidate_border_color": "#DDD4FFFF",
+      "hilited_candidate_shadow_color": "#DDD4FFCC",
+      "hilited_comment_text_color": "#F3EEFFFF",
+      "prevpage_color": "#9484B8FF",
+      "nextpage_color": "#9484B8FF"
+    }
+  },
+  "overlay": {
+    "theme_id": "emilia_frost",
+    "enabled": true,
+    "anchor": "top_right",
+    "scale": 0.52,
+    "offset_x": -12,
+    "offset_y": 50,
+    "opacity": 255,
+    "clamp_to_screen": true,
+    "fade_in_ms": 120,
+    "fade_drop_px": 4,
+    "continuity_grace_ms": 220,
+    "weasel_shadow_pad": 12,
+    "animation": {
+      "enabled": true,
+      "fps": 30,
+      "breathing": {
+        "enabled": true,
+        "period_sec": 4.2,
+        "scale_y_amp": 0.012,
+        "shift_y_px": 1.5,
+        "steps": 24
+      },
+      "blinking": {
+        "enabled": true,
+        "min_interval_sec": 4.0,
+        "max_interval_sec": 6.2,
+        "double_blink_prob": 0.20,
+        "half_ms": 45,
+        "closed_ms": 95
+      }
+    },
+    "frames": {
+      "open": "themes/emilia_frost/assets/frames/open.png",
+      "half": "themes/emilia_frost/assets/frames/half.png",
+      "closed": "themes/emilia_frost/assets/frames/closed.png",
+      "fallback_static": "themes/emilia_frost/assets/cutout.png"
+    },
+    "layers": {
+      "enabled": true,
+      "pet_motion": "float",
+      "pet_float_amp": 3.5,
+      "pet_float_period": 2.5,
+      "pet_hop_px": 3.0,
+      "meta": "themes/emilia_frost/assets/layers/layers_meta.json",
+      "girl_open": "themes/emilia_frost/assets/layers/girl_open.png",
+      "girl_half": "themes/emilia_frost/assets/layers/girl_half.png",
+      "girl_closed": "themes/emilia_frost/assets/layers/girl_closed.png",
+      "cat_open": "themes/emilia_frost/assets/layers/cat_open.png",
+      "cat_happy": "themes/emilia_frost/assets/layers/cat_happy.png",
+      "cat_ear": "themes/emilia_frost/assets/layers/cat_ear.png"
+    },
+    "decorations": [
+      {
+        "image": "themes/emilia_frost/assets/decor/left_frost_crystal.png",
+        "anchor": "top_left",
+        "offset_x": -16,
+        "offset_y": -14,
+        "scale": 1.0,
+        "opacity": 0.94
+      }
+    ],
+    "audio": {
+      "enabled": true,
+      "easter_egg_enabled": true,
+      "master_volume": 0.65,
+      "sound_dir": "themes/emilia_frost/sounds"
+    },
+    "fx": {
+      "enabled": true,
+      "show_badge": true,
+      "max_particles": 10,
+      "halo_rgba": "#CCBCF85F",
+      "pulse_rgba": "#B0DAFFAF",
+      "border_outer": "#A6D4FF78",
+      "border_inner": "#D6C2FFC3",
+      "bead_a": "#B6E0FFCD",
+      "bead_b": "#D0B8FCAF",
+      "badge_bg": "#F0EBFCD7",
+      "badge_border": "#BED6FCC3",
+      "badge_text": "#4E3E6EEB",
+      "stage2_label": "精灵共鸣",
+      "stage3_label": "冰华绽放",
+      "main_shape": "snowflake",
+      "main_color": "#E8EAFFE1",
+      "dust_shape": "starlet",
+      "dust_color": "#E2DCFFE6",
+      "accent_shape": "starlet",
+      "accent_color": "#CEBAFAE1",
+      "note_color": "#BAA4F2DC",
+      "enable_steam": false,
+      "enable_spirit_orbs": true,
+      "orb_colors": ["#AADAFFFF", "#CEB8FCFF", "#E2F0FFFF"],
+      "enable_magic_ring": true,
+      "magic_ring_color": "#B6DEFFA5",
+      "enable_pet_sparkle": true,
+      "glint_anchor_rel": [86, 84]
+    },
+    "window_detection": {
+      "class_prefix": "ATL:",
+      "min_width": 60,
+      "max_width": 2400,
+      "min_height": 24,
+      "max_height": 800
+    }
+  },
+  "asset_pipeline": {
+    "source_image": "themes/emilia_frost/assets/raw/source_bg.jpg",
+    "focus_crop": [400, 40, 990, 435],
+    "alpha_ramp": [0.24, 0.76],
+    "left_fade": [475, 565],
+    "bottom_fade": [410, 358],
+    "top_right_exclude": [870, 224],
+    "extra_polygons": [
+      [
+        [932, 226], [938, 228], [944, 233], [954, 232], [963, 235],
+        [972, 231], [975, 233], [974, 245], [969, 255], [967, 263],
+        [963, 269], [966, 279], [970, 293], [972, 306], [971, 316],
+        [958, 318], [943, 316], [931, 313], [928, 300], [929, 286],
+        [934, 273], [935, 267], [929, 259], [927, 248], [929, 237]
+      ],
+      [
+        [612, 136], [625, 118], [642, 117], [656, 128], [662, 148],
+        [656, 172], [652, 215], [648, 275], [626, 275], [608, 290],
+        [590, 285], [596, 242], [610, 206], [616, 182], [598, 198],
+        [588, 190], [606, 168], [605, 152]
+      ],
+      [
+        [555, 398], [568, 368], [596, 338], [625, 312], [648, 270],
+        [798, 252], [835, 272], [858, 308], [872, 348], [870, 392],
+        [832, 400], [760, 406], [670, 406], [595, 402]
+      ]
+    ],
+    "eyes": [
+      {
+        "x0": 691, "x1": 724,
+        "y_top": 218.5, "y_bot": 231.0,
+        "arch_h": 5.5, "tilt": -5.5,
+        "skin_top": [248, 236, 244],
+        "skin_mid": [252, 233, 240],
+        "lash_color": [92, 72, 112],
+        "crease_color": [186, 166, 202]
+      },
+      {
+        "x0": 763, "x1": 796,
+        "y_top": 192.5, "y_bot": 206.5,
+        "arch_h": 6.0, "tilt": -5.8,
+        "skin_top": [248, 236, 244],
+        "skin_mid": [252, 233, 240],
+        "lash_color": [92, 72, 112],
+        "crease_color": [186, 166, 202]
+      }
+    ],
+    "face_preview_box": [665, 160, 820, 265]
+  }
+}

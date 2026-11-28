@@ -1,0 +1,25 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime files and configuration backups
+*.log
+*.tmp
+*.bak
+weasel_skin_backups/
+weasel_skin_heartbeat.txt
+weasel_skin_status.tsv
+weasel_skin_switch_request_*.txt
+.weasel_skin_apply.lock
+
+# Historical references and local interaction screenshots
+/assets_archive/
+
+# Local editor and OS files
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

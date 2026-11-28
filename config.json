@@ -1,0 +1,109 @@
+{
+  "theme_id": "chino_cafe",
+  "enabled": true,
+  "anchor": "top_right",
+  "scale": 0.54,
+  "offset_x": -12,
+  "offset_y": 76,
+  "opacity": 255,
+  "clamp_to_screen": true,
+  "fade_in_ms": 120,
+  "fade_drop_px": 3,
+  "continuity_grace_ms": 220,
+  "weasel_shadow_pad": 12,
+  "animation": {
+    "enabled": true,
+    "fps": 30,
+    "breathing": {
+      "enabled": true,
+      "period_sec": 4.4,
+      "scale_y_amp": 0.01,
+      "shift_y_px": 1.2,
+      "steps": 24
+    },
+    "blinking": {
+      "enabled": true,
+      "min_interval_sec": 4.0,
+      "max_interval_sec": 6.0,
+      "double_blink_prob": 0.18,
+      "half_ms": 45,
+      "closed_ms": 95
+    }
+  },
+  "frames": {
+    "open": "themes/chino_cafe/assets/frames/open.png",
+    "half": "themes/chino_cafe/assets/frames/half.png",
+    "closed": "themes/chino_cafe/assets/frames/closed.png",
+    "fallback_static": "themes/chino_cafe/assets/cutout.png"
+  },
+  "layers": {
+    "enabled": true,
+    "pet_motion": "squash",
+    "pet_breath_amp": 0.028,
+    "pet_bounce_squash": 0.062,
+    "meta": "themes/chino_cafe/assets/layers/layers_meta.json",
+    "girl_open": "themes/chino_cafe/assets/layers/girl_open.png",
+    "girl_half": "themes/chino_cafe/assets/layers/girl_half.png",
+    "girl_closed": "themes/chino_cafe/assets/layers/girl_closed.png",
+    "cat_open": "themes/chino_cafe/assets/layers/cat_open.png",
+    "cat_happy": "themes/chino_cafe/assets/layers/cat_happy.png",
+    "cat_ear": "themes/chino_cafe/assets/layers/cat_ear.png"
+  },
+  "decorations": [
+    {
+      "image": "themes/chino_cafe/assets/decor/left_cafe_emblem.png",
+      "anchor": "bottom_left",
+      "offset_x": -10,
+      "offset_y": -6,
+      "scale": 0.92,
+      "opacity": 0.88
+    }
+  ],
+  "audio": {
+    "enabled": true,
+    "easter_egg_enabled": true,
+    "master_volume": 0.65,
+    "sound_dir": "themes/chino_cafe/sounds"
+  },
+  "fx": {
+    "enabled": true,
+    "show_badge": true,
+    "max_particles": 8,
+    "halo_rgba": "#F8E0BA5F",
+    "pulse_rgba": "#FCF8F0AF",
+    "border_outer": "#8FB3DA73",
+    "border_inner": "#FCF8F0BE",
+    "bead_a": "#FFFBFAF0",
+    "bead_b": "#9BC0E6A5",
+    "badge_bg": "#FCF8F2DC",
+    "badge_border": "#D6C4ACC3",
+    "badge_text": "#5A4A42EB",
+    "stage2_label": "奶泡拉花",
+    "stage3_label": "午后满座",
+    "main_shape": "starlet",
+    "main_color": "#A2C6ECE1",
+    "dust_shape": "dust",
+    "dust_color": "#FFF9EEE1",
+    "accent_shape": "heart",
+    "accent_color": "#ECBAA6D7",
+    "note_color": "#8FB3DAE1",
+    "bunny_color": "#FFFAF4DC",
+    "enable_steam": true,
+    "steam_idle_color": "#FFFCF68C",
+    "steam_flow_color": "#FFF2D6A5",
+    "steam_anchor_rel": [
+      330,
+      316
+    ],
+    "enable_spirit_orbs": false,
+    "enable_magic_ring": false,
+    "enable_pet_sparkle": false
+  },
+  "window_detection": {
+    "class_prefix": "ATL:",
+    "min_width": 60,
+    "max_width": 2400,
+    "min_height": 24,
+    "max_height": 800
+  }
+}
